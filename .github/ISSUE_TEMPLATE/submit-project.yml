@@ -1,0 +1,66 @@
+name: 投稿项目
+description: 推荐一个你认为真能跑、真有用的 AI 视频开源项目、Skill、MCP 或工作流。
+title: "[投稿] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        《真金》只收编辑部能亲手跑通、有真实产出或明确省事、并且写得清局限的项目。
+        请把下面几项写具体。缺复现方式、产出证明或局限的投稿，无法进入实测。
+  - type: input
+    id: project
+    attributes:
+      label: 项目名称与 GitHub 链接
+      description: 写出项目名和仓库地址。如果没有 GitHub 仓库，请给出可验证的项目主页。
+      placeholder: 例如：项目名 https://github.com/owner/repo
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 属于 AI 视频创作哪个环节
+      options:
+        - 选题/脚本
+        - 画面/代码动画生成
+        - 剪辑/配音/字幕
+        - 数据复盘/留存验证
+        - MCP/Skill/自动化工作流
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: pain
+    attributes:
+      label: 一句话说清解决什么真实痛点
+      description: 写创作者原来卡在哪一步，不要写口号。
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 30 秒可复现方式或在线体验地址
+      description: 写出命令、环境要求，或可直接打开的 Demo 链接。
+    validations:
+      required: true
+  - type: textarea
+    id: proof
+    attributes:
+      label: 真实产出证明
+      description: 成片链接、截图、实测数据，或它省掉的具体步骤。
+    validations:
+      required: true
+  - type: textarea
+    id: limits
+    attributes:
+      label: 诚实写出已知局限或目前不适合的场景
+      description: 安装成本、硬件、付费接口、效果不稳定的情况，都可以写。
+    validations:
+      required: true
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: 同步推荐
+      options:
+        - label: 我同意入选后，在《真金》GitHub 周刊、主理人公众号每周图文实测，以及抖音短视频实操演示中同步推荐（三端曝光）。
+          required: true
