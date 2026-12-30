@@ -2,13 +2,15 @@
 
 **只收真能跑、真有用、真话实说的 AI 视频开源项目、Skill、MCP 与工作流。**
 
-每周五一期，每期严选 3–5 个。编辑部先跑，再写它帮创作者省了哪一步，以及它现在做不好什么。
+《真金》面向 2027 年的新内容时代。每周五一期，每期严选 3–5 个。编辑部先跑，再写它帮创作者跨过了哪一道新坎，以及它现在做不好什么。
 
 [English](#english)
 
 ## 为什么叫《真金》
 
 真金不怕火炼。名字不是奖状，是门槛：项目要经得起亲手跑一遍。宣传页、演示视频和 Star 数都不能代替一次真实操作。
+
+《真金》不唯 Star 论。也不收大家早就会用的上一代传统剪辑、加字幕熟面孔。会剪、会加字幕，不等于帮 2027 年的创作者跨过新坎。
 
 范围只限 **AI 视频内容创作全链路**：
 
@@ -19,6 +21,20 @@
 - Agent Skill、MCP 与自动化工作流
 
 不收大模型新闻，不收只有概念没有入口的项目。
+
+## 主编一问
+
+每个入选项目必须先回答：
+
+**它帮 2027 年的 AI 视频创作者跨过了哪一道新坎？**
+
+三道坎至少过一道：
+
+1. **告别抽卡，走向可控。** 能像改代码一样局部精准修改镜头、节奏、画面，或保持角色、分镜一致。不用改一秒就整条重抽。
+2. **告别手点网页，把流水线交给 Agent。** 原生 Agent Skill、MCP Server 或 CLI-first，能直接接进 Claude Code、Codex、Cursor 自动干活。
+3. **告别盲发，走向可拆解与可验证。** 帮创作者拆透爆款结构，在发布前验证观众留存与反馈。
+
+答不出这道坎，即使能跑、Star 再高，也不入选。
 
 ## 三条硬门槛
 
@@ -58,15 +74,23 @@
 
 ## 关于发起人
 
-发起人是 [shine9527-hash](https://github.com/shine9527-hash)，也在做 [Shine-audience-lab](https://github.com/shine9527-hash/Shine-audience-lab)。《真金》按上面三条门槛选项目，发起人自己的项目不进入推荐清单。
+发起人是 [shine9527-hash](https://github.com/shine9527-hash)，也在做 [Shine-audience-lab](https://github.com/shine9527-hash/Shine-audience-lab)。《真金》按上面的主编一问和三条门槛选项目，发起人自己的项目不进入推荐清单。
 
 ---
 
 ## English
 
-**True Gold Weekly** is a hands-on journal of open-source tools, agent skills, MCP servers, and workflows for AI video creation.
+**True Gold Weekly** is a hands-on journal of open-source tools, agent skills, MCP servers, and workflows for AI video creation in the 2027 content era.
 
-One issue every Friday, 3–5 projects. A project is listed only if the editors can run it, it produces a real result or clearly saves a real step, and the write-up states its limits.
+One issue every Friday, 3–5 projects. Stars are not the bar. Familiar tools that only repeat last-generation editing or captioning are not listed.
+
+Before a project is listed, it must answer one editor's question: **which new obstacle does it help a 2027 AI video creator get past?**
+
+1. Leave rerolling behind and make the shot controllable: change one shot, beat, or frame, or keep a character and storyboard consistent, without regenerating the whole video.
+2. Leave clicking through web pages behind and hand the pipeline to an agent: a native skill, MCP server, or CLI that Claude Code, Codex, or Cursor can run.
+3. Leave blind publishing behind: break down why a hit works, and check retention and audience response before publishing.
+
+A project is listed only if the editors can run it, it produces a real result or clearly saves a real step, and the write-up states its limits.
 
 Selected projects are archived in this repository, and the editor also covers them in a weekly WeChat article and a Douyin hands-on video.
 
